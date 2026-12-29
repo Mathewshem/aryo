@@ -1,16 +1,16 @@
 "use client";
 import { Suspense } from "react";
-import { Disc3, Mic2, Shirt, Music4, Megaphone, Phone, MessageCircle, EyeOff, Eye, CalendarPlus } from "lucide-react";
+import { Disc3, Mic2, Shirt, Music4, Megaphone, Palette, Phone, MessageCircle, EyeOff, Eye, CalendarPlus } from "lucide-react";
 import ResourcePage from "./ResourcePage";
 import Avatar from "@/lib/ui/Avatar";
 import { CATEGORIES, PAYMENT_METHODS, catOf, kes } from "@/lib/constants";
 
-export const CAT_ICON = { dj: Disc3, host: Mic2, designer: Shirt, artist: Music4, mc: Megaphone };
+export const CAT_ICON = { dj: Disc3, host: Mic2, designer: Shirt, artist: Music4, mc: Megaphone, creative: Palette };
 export const waLink = (p) => p ? `https://wa.me/${String(p).replace(/\D/g, "").replace(/^0/, "254")}` : null;
 export const igLink = (v) => v ? (String(v).startsWith("http") ? v : `https://www.instagram.com/${String(v).replace(/^@/, "")}/`) : null;
 export const igHandle = (v) => v ? "@" + String(v).replace(/^https?:\/\/(www\.)?instagram\.com\//, "").replace(/^@/, "").replace(/\/.*$/, "") : "";
 
-const SPECIALITY = { dj: ["Genres", "Afrobeats, Amapiano, R'n'B…"], host: ["What they do", "Hosting, hype, comedy…"], mc: ["Style", "Hype MC, event MC…"], artist: ["Genre", "Gengetone, Afro-pop…"], designer: ["Speciality", "Suits, streetwear, styling…"] };
+const SPECIALITY = { dj: ["Genres", "Afrobeats, Amapiano, R'n'B…"], host: ["What they do", "Hosting, hype, comedy…"], mc: ["Style", "Hype MC, event MC…"], artist: ["Genre", "Gengetone, Afro-pop…"], designer: ["Speciality", "Suits, streetwear, styling…"], creative: ["What they create", "Photography, video, content, art…"] };
 
 export function personFields(category) {
   const [specLabel, specPh] = SPECIALITY[category] || SPECIALITY.dj;

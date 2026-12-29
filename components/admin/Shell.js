@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import {
-  LayoutDashboard, CalendarCheck2, Disc3, Mic2, Shirt, Music4, Megaphone, Building2, Handshake, Globe2, UsersRound, Settings, History,
+  LayoutDashboard, CalendarCheck2, Disc3, Mic2, Shirt, Music4, Megaphone, Palette, Building2, Handshake, Globe2, UsersRound, Settings, History,
   Search, Bell, ChevronDown, LogOut, UserRound, Menu, X, Loader2, Wallet,
 } from "lucide-react";
 import { payState, kes } from "@/lib/constants";
@@ -24,6 +24,7 @@ const NAV = [
     { href: "/admin/designers", label: "Designers", icon: Shirt },
     { href: "/admin/artists", label: "Artists", icon: Music4 },
     { href: "/admin/mcs", label: "MCs", icon: Megaphone },
+    { href: "/admin/creatives", label: "Creatives", icon: Palette },
   ] },
   { title: "Network", items: [
     { href: "/admin/clubs", label: "Clubs", icon: Building2 },

@@ -50,3 +50,8 @@ drop policy if exists aryo_settings_public on public.aryo_settings;
 alter table public.aryo_settings drop column if exists happy_hour;
 alter table public.aryo_settings drop column if exists map_url;
 alter table public.aryo_settings rename column booking_alert_emails to alert_emails;
+
+-- 003: Creatives tab
+alter table public.aryo_talent drop constraint if exists aryo_talent_category_check;
+alter table public.aryo_talent add constraint aryo_talent_category_check
+  check (category in ('dj','host','mc','artist','designer','creative'));

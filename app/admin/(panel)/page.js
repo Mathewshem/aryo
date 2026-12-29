@@ -10,7 +10,7 @@ import { CAT_ICON } from "@/components/admin/people";
 import { fmtDay, PayPill } from "@/components/admin/gigs";
 import { CATEGORIES, catLabel, kes } from "@/lib/constants";
 
-const CAT_COLORS = { dj: "#C29A4A", host: "#7C5CFF", designer: "#3B82F6", artist: "#E0663A", mc: "#2F9E6E", other: "#9A958B" };
+const CAT_COLORS = { dj: "#C29A4A", host: "#7C5CFF", designer: "#3B82F6", artist: "#E0663A", mc: "#2F9E6E", creative: "#D9487D", other: "#9A958B" };
 
 function Spark({ data, k, color }) {
   return (
